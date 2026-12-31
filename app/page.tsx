@@ -110,7 +110,7 @@ const projects = [
     tags: ["Client Work", "AI", "Web App"],
     metric: "AI chatbot for 24/7 client support, Instant legal guidance",
     image: "/gcounsel-law-ai.jpg",
-    demoUrl: "https://gcouncellaw-nfsyvu02d-nadvolods-projects.vercel.app/",
+    demoUrl: "https://gcounsellaw.com/",
   },
   {
     id: 11,
@@ -120,7 +120,7 @@ const projects = [
     tags: ["Client Work", "Web App", "Lead Generation"],
     metric: "Professional legal presence, Lead capture optimization",
     image: "/gcounsel-law.jpg",
-    demoUrl: "https://gcounsellaw.com/about-us/",
+    demoUrl: "https://gcounsellaw.com/about",
   },
   {
     id: 12,
@@ -168,7 +168,7 @@ const projects = [
     tags: ["Portfolio", "Personal Brand", "Client Work"],
     metric: "Authority positioning, 50K+ community reach, Industry recognition",
     image: "/nikolay-portfolio.jpg",
-    demoUrl: "https://nikolaydev.vercel.app/",
+    demoUrl: "https://nikolayspeaks.com/",
   },
   {
     id: 17,
